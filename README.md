@@ -1,3 +1,5 @@
+## RAG (Retrieval-Augmented Generation) system using BGE embeddingswith with FAISS vector search.
+
 This project implements a local Retrieval-Augmented Generation (RAG) pipeline designed to answer user questions based on PDF documents.
 
 The system extracts text from documents, splits it into chunks, generates semantic embeddings using BAAI/bge-small-en, and indexes them with FAISS for efficient similarity search. At query time, the system retrieves the most relevant document segments and injects them into a prompt, allowing a local LLM (Qwen) to generate context-aware responses.
